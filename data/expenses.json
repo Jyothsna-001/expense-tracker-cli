@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-03-12",
+    "amount": 150.0,
+    "category": "Food",
+    "description": "Lunch"
+  },
+  {
+    "date": "2026-03-12",
+    "amount": 100.0,
+    "category": "Rent",
+    "description": "House"
+  }
+]
